@@ -1,6 +1,6 @@
 Termos de Uso do Reel Nest
 
-Data de vigência: 25 de novembro de 2026
+Data de vigência: 9 de dezembro de 2026
 
 ※ As disposições marcadas com 【Importante】 afetam de forma significativa os direitos e obrigações do Usuário. Leia-as com atenção.
 
@@ -18,13 +18,13 @@ Artigo 2 (Definições)
 
 Artigo 3 (Vigência e alteração dos Termos)
 1. Estes Termos são levados ao conhecimento dos Usuários por meio de sua publicação no Serviço e na página web de termos da Empresa (https://fellowsurvivor.com/products/reel-nest/terms/). Antes de o Usuário utilizar o recurso de download pela primeira vez, a Empresa apresentará os principais pontos destes Termos e obterá o seu consentimento; o Usuário que não consentir não poderá utilizar o recurso de download.
-2. A Empresa poderá alterar estes Termos na medida permitida pela legislação aplicável. Nesse caso, anunciará os principais pontos da alteração e a data de aplicação em um aviso exibido ao abrir o aplicativo, com antecedência mínima de 7 dias da data de aplicação (30 dias no caso de alterações desfavoráveis ao Usuário ou de especial importância). O motivo da alteração e o texto integral dos Termos alterados serão publicados na tela de termos do aplicativo, que pode ser aberta a partir do aviso, e na página web de termos mencionada no item 1; os Termos anteriores e a comparação do conteúdo antes e depois da alteração podem ser consultados na página web de termos mencionada no item 1.
+2. A Empresa poderá alterar estes Termos na medida permitida pela legislação aplicável. As alterações são feitas junto com uma atualização do aplicativo que as reflita, e os Termos alterados se aplicam a partir do dia em que essa atualização for lançada (data de aplicação). A Empresa anunciará os principais pontos da alteração e a data de aplicação em um aviso exibido ao abrir o aplicativo após a atualização. No entanto, alterações desfavoráveis ao Usuário seguem o item 3, e, se a Empresa alterar o conteúdo principal do Serviço pago em prejuízo dos Usuários ou encerrar o Serviço, avisará com antecedência nos termos do artigo 4, item 4. O motivo da alteração e o texto integral dos Termos alterados serão publicados na tela de termos do aplicativo, que pode ser aberta a partir do aviso, e na página web de termos mencionada no item 1; os Termos anteriores e a comparação do conteúdo antes e depois da alteração podem ser consultados na página web de termos mencionada no item 1.
 3. 【Importante】 Alterações desfavoráveis ao Usuário só se aplicarão a ele se ele concordar com os Termos alterados, e a Empresa obterá esse consentimento antes que o Usuário volte a utilizar o recurso de download ou o Nest. As demais alterações se aplicam a partir da data de aplicação anunciada conforme o item 2. O Usuário que não concordar com os Termos alterados poderá deixar de utilizar o Serviço, e o Usuário Pro poderá cancelar antecipadamente e obter reembolso nos termos do artigo 6, item 3, alínea b.
 
 Artigo 4 (Prestação e alteração do Serviço)
 1. A Empresa oferece os seguintes serviços:
    - Navegação de páginas da web (navegador)
-   - Detecção e download de recursos de mídia em páginas da web (sujeitos às restrições do artigo 5; usuários gratuitos baixam cada arquivo com no máximo 2 conexões e podem ter até 5 downloads em andamento ao mesmo tempo; os demais começam na sequência, à medida que os anteriores terminam)
+   - Detecção e download de recursos de mídia em páginas da web (sujeitos às restrições do artigo 5; usuários gratuitos baixam cada arquivo com no máximo 2 conexões, ou como download rápido com no máximo 32 conexões depois de assistir a um anúncio premiado até o fim nos termos do artigo 6, item 6, e podem ter até 5 downloads em andamento ao mesmo tempo; os demais começam na sequência, à medida que os anteriores terminam)
    - Armazenamento e gerenciamento dos arquivos baixados
    - Recursos adicionais, como histórico de navegação, histórico de downloads e favoritos
    - Espaço de armazenamento privado no aplicativo ("Nest") (Usuários gratuitos podem usar até 3 GB; consulte o artigo 5-2)
@@ -62,7 +62,12 @@ Artigo 6 (Serviço pago e pagamento)
    b) Cancelamento antecipado: se o Usuário solicitar pelo contato da Empresa (support@fellowsurvivor.com), a Empresa encerrará o acesso ao Pro no dia em que confirmar a solicitação e reembolsará o valor pago descontado o valor correspondente ao período já utilizado. Esse valor é calculado dividindo o valor pago pelo número total de dias do período de faturamento e multiplicando pelo número de dias utilizados.
 4. A desistência e os reembolsos podem ser solicitados pelo procedimento de solicitação de reembolso do Google Play ou pelo contato da Empresa, e a Empresa processará o reembolso pelo Google Play em até 3 dias úteis a contar do recebimento da solicitação.
 5. 【Importante】 A assinatura é renovada automaticamente a cada ciclo de faturamento até que o Usuário a cancele. Os preços, planos e benefícios da assinatura seguem o que é exibido na tela de assinatura do aplicativo. Se a Empresa pretender aumentar o preço da assinatura, informará o novo valor e a data de aplicação na forma e no prazo exigidos pela legislação aplicável e obterá o consentimento do Usuário; se o Usuário não consentir, a assinatura não será renovada pelo novo preço e terminará ao fim do período de faturamento em curso. No entanto, quando o teste gratuito terminar e a assinatura passar a ser paga, ou quando o período de desconto terminar e o valor cobrado aumentar, a Empresa obterá separadamente dos Usuários na República da Coreia, por meio do Google Play, nos 30 dias anteriores à conversão ou ao aumento, o consentimento quanto à data e hora, aos valores antes e depois da mudança e à forma de pagamento; se o Usuário não consentir, o valor convertido ou aumentado não será cobrado e a assinatura será cancelada.
-6. Os recursos básicos do Serviço podem ser utilizados independentemente da assinatura do Pro. No entanto, o Usuário gratuito precisa assistir a um anúncio premiado até o fim para baixar vídeos e, a partir do momento em que ele terminar, poderá baixar vídeos por 15 minutos (o tempo restante é perdido se o dispositivo for reiniciado). Se a Empresa não conseguir confirmar o status de uso do Pro (assinatura ou passe) (por erro de rede, falha de conexão com o Google Play etc.), os downloads de vídeo poderão ficar temporariamente restritos.
+6. Os recursos básicos do Serviço podem ser utilizados independentemente da assinatura do Pro. Aos downloads do Usuário gratuito aplica-se o seguinte.
+   a) Os arquivos que um site fornece diretamente quando o Usuário toca em um botão ou link de download de uma página da web podem ser baixados sem assistir a anúncios, mesmo que sejam vídeos. No entanto, se o que o site fornecer for uma lista de reprodução de streaming (como HLS ou DASH), aplica-se a alínea b).
+   b) Para baixar os vídeos que o Serviço encontra nas páginas da web, o Usuário precisa assistir a um anúncio premiado até o fim.
+   c) Depois de assistir a um anúncio premiado até o fim, o Usuário pode usar os downloads de vídeo da alínea b) por 15 minutos a partir do momento em que ele terminar. O download para o qual o anúncio foi assistido e os downloads iniciados nesses 15 minutos são downloads rápidos (cada download é dividido em no máximo 32 conexões), e um download iniciado como rápido continua rápido mesmo que seja retomado ou repetido depois dos 15 minutos. O tempo restante é perdido se o dispositivo for reiniciado.
+   d) Se não for possível carregar um anúncio e a Empresa permitir os downloads de vídeo da alínea b) sem anúncio, o download rápido não se aplica.
+   Se a Empresa não conseguir confirmar o status de uso do Pro (assinatura ou passe) (por erro de rede, falha de conexão com o Google Play etc.), os downloads de vídeo da alínea b) poderão ficar temporariamente restritos.
 
 Artigo 6-2 (Uso por menores)
 1. O Serviço não é direcionado a menores de 14 anos.
@@ -88,7 +93,7 @@ Artigo 6-4 (Passe Pro)
 6. O passe Pro fornecido gratuitamente não está sujeito a desistência nem a reembolso. O Usuário que tiver ao mesmo tempo o passe Pro e a assinatura Pro poderá continuar usando o Pro com o passe Pro mesmo se cancelar a assinatura, e a desistência, o cancelamento e o reembolso da assinatura seguem o artigo 6.
 
 Artigo 7 (Publicidade)
-A Empresa poderá exibir aos Usuários gratuitos anúncios de redes de publicidade de terceiros (como o Google AdMob) para apoiar a operação do Serviço, e os downloads de vídeo do Usuário gratuito estão vinculados à visualização de anúncios premiados nos termos do artigo 6, item 6. Os anúncios fornecidos pela Empresa não são exibidos aos Usuários Pro (exceto os anúncios que fazem parte das próprias páginas da web visitadas pelo Usuário).
+A Empresa poderá exibir aos Usuários gratuitos anúncios de redes de publicidade de terceiros (como o Google AdMob) para apoiar a operação do Serviço, e, nos termos do artigo 6, item 6, o Usuário gratuito precisa assistir a um anúncio premiado para baixar os vídeos que o Serviço encontra nas páginas da web ou para usar o download rápido. Os anúncios fornecidos pela Empresa não são exibidos aos Usuários Pro (exceto os anúncios que fazem parte das próprias páginas da web visitadas pelo Usuário).
 
 Artigo 8 (Obrigações do Usuário)
 O Usuário não deverá praticar nenhum dos seguintes atos:
@@ -122,9 +127,8 @@ Artigo 13 (Traduções)
 Estes Termos foram redigidos em coreano e podem ser disponibilizados em tradução. Se uma tradução divergir da versão em coreano, prevalecerá a versão em coreano.
 
 Disposição final
-1. Estes Termos entram em vigor em 25 de novembro de 2026.
-2. Esta revisão aumenta o limite de armazenamento do Nest para Usuários gratuitos de 2 GB para 3 GB (artigo 4 e artigo 5-2, item 1). As demais disposições são as mesmas dos Termos anteriores.
-3. Como esta mudança beneficia os usuários, a Empresa a aplica a partir de 18 de novembro de 2026, antes da data de vigência.
+1. Estes Termos entram em vigor em 9 de dezembro de 2026.
+2. Esta revisão estabelece que os Termos mudam junto com as atualizações do aplicativo e se aplicam a partir do dia em que a atualização for lançada (artigo 3, item 2), e permite que Usuários gratuitos baixem sem assistir a anúncios os arquivos que os sites fornecem diretamente e usem o download rápido depois de assistir a um anúncio premiado (artigo 4, artigo 6, item 6, e artigo 7). As demais disposições são as mesmas dos Termos anteriores.
 
 Informações da empresa
 Nome: Fellow Survivor Studio
